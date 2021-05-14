@@ -8,13 +8,14 @@
 ## Install the user script
 
  * Download a user script extension for your web browser if you don't already have one:
-   * Only tested using [Tampermonkey](https://www.tampermonkey.net/)
-   * Greasemonkey should also work, but it is untested.
+   * Only tested using [Tampermonkey](https://www.tampermonkey.net/) which supports Chrome, Microsoft Edge, Safari, Opera Next, and Firefox.
+   * For Firefox, [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/) should also work, but it is untested.
  * Open your browser and click the Tampermonkey icon in your plugins tray.
  * Choose the "Dashboard" option
  * Click the Utilities tab
  * Under "File" click the "Choose File" button under import
  * Browse to the folder where you extracted SudokuSolver and choose the `Fpuzzles-SudokuSolver.user.js` file.
+ * Save the script.
 
 ## Start the SudokuSolver server:
  * Open a command window / terminal and change directory to where you extracted the zip/tarball.
