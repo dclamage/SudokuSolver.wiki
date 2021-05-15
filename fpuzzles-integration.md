@@ -28,6 +28,33 @@
 Accepting connections from localhost:4545
 Press CTRL + Q to quit.
 ```
+ * OSX and Linux users, if you get a "`Permission denied`" error, then type the following command and try again:
+```
+chmod +x SudokuSolverConsole
+```
+
+## Mac Users
+If you're using MacOS Catalina, you may encounter security warnings like the one pictured below when running SudokuSolverConsole for the first time.
+
+<img src="./securitywarning.png" alt="MacOS security warning" width="400"/>
+
+To run SudokuSolverConsole:
+
+1. Press the Cancel button
+2. Open SystemPreferences
+3. Click on Security & Privacy.
+4. You should see a message like the following in the General tab.
+
+<img src="./systempreferences.png" alt="MacOS SystemPreferences" width="500"/>
+
+5. Click Allow Anyway.
+6. Re-run SudokuSolverConsole.
+7. You will see a warning message like before, but this time with an Open button.
+
+<img src="./securitywarning2.png" alt="MacOS security warning" width="400"/>
+
+8. Click Open.
+9. You will see several more warning messages for each dylib used by SudokuSolverConsole, for which you'll have to repeat the steps above.
 
 ## Connect
  * Open f-puzzles.com in your browser, optionally to a puzzle you already have saved
