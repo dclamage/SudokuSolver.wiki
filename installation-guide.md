@@ -1,0 +1,62 @@
+# Intallation Guide
+SudokuSolver is a set of portable files which require no installation. It is also a command-line application, and it is out of scope of this document to teach you how to use the command-line tools for your operating system. You will need a rudimentary understanding of what a command window or terminal is, how to change directories within it, and how to run programs that which are the local directory with command-line options.
+
+## Initial Setup
+1. Download the [latest release](https://github.com/dclamage/SudokuSolver/releases) of SudokuSolver for your platform.
+2. Create a directory for the solver and extract all the files there.
+
+## Running the Program (Windows)
+1. Open a command window by opening the start menu and typing `cmd` and pressing enter.
+2. Change directory to where you extracted the zip file.
+3. Type the following command:
+```
+SudokuSolverConsole
+```
+4. You should see the a help message appear.
+    * **NOTE:** Double-clicking the exe from explorer will run the program, but it will also immediately close after finishing.
+
+## Running the Program (OSX / Linux)
+1. Open a terminal
+2. Change directory to where you extracted the zip / tar.gz file.
+3. Type the following command:
+```
+./SudokuSolverConsole
+```
+4. You should see the a help message appear.
+5. If you get a "`Permission denied`" error, then type the following command and try again:
+```
+chmod +x SudokuSolverConsole
+```
+
+## Updating
+1. To update to a new [release](https://github.com/dclamage/SudokuSolver/releases), it is recommended to extract the files to a new directory. Once confirming the new release works for you, you can delete your old directory. (Unless, of course, you have file saved there that you'd like to keep).
+    * **NOTE:** Extracting into the existing directory and replacing all files should work, but may cause issues if old files remain which are no longer used.
+2. If using the [[f-puzzles.com Integration|fpuzzles-integration]], remember to update your user script as well.
+3. [Join the Discord server](https://discord.gg/AEhpTG4z45) to receive notifications about new releases.
+
+## Additional Note for Mac (OSX) Users
+If you're using MacOS Catalina, you may encounter security warnings like the one pictured below when running SudokuSolverConsole for the first time.
+
+<img src="./securitywarning.png" alt="MacOS security warning" width="400"/>
+
+To run SudokuSolverConsole:
+
+1. Press the Cancel button
+2. Open SystemPreferences
+3. Click on Security & Privacy.
+4. You should see a message like the following in the General tab.
+
+<img src="./systempreferences.png" alt="MacOS SystemPreferences" width="500"/>
+
+5. Click Allow Anyway.
+6. Re-run SudokuSolverConsole.
+7. You will see a warning message like before, but this time with an Open button.
+
+<img src="./securitywarning2.png" alt="MacOS security warning" width="400"/>
+
+8. Click Open.
+9. You will see several more warning messages for each dylib used by SudokuSolverConsole, for which you'll have to repeat the steps above.
+
+## What next
+* [[Using f-puzzles.com Integration|fpuzzles-integration]] - Set up f-puzzles.com integration.
+* [[Commandline Options|commandline-options]] - Learn about the various command-line options.
