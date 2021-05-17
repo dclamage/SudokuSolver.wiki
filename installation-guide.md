@@ -1,5 +1,5 @@
 # Intallation Guide
-SudokuSolver is a set of portable files which require no installation. It is also a command-line application, and it is out of scope of this document to teach you how to use the command-line tools for your operating system. You will need a rudimentary understanding of what a command window or terminal is, how to change directories within it, and how to run programs that which are the local directory with command-line options.
+SudokuSolver is a set of portable files which require no installation. It is also a command-line application, and it is out of scope of this document to teach you how to use the command-line tools for your operating system. You will need a rudimentary understanding of what a command window or terminal is, how to change directories within it, and how to run programs which are the in the current directory with command-line options.
 
 ## Initial Setup
 1. Download the [latest release](https://github.com/dclamage/SudokuSolver/releases) of SudokuSolver for your platform.
