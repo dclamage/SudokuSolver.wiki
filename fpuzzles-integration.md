@@ -17,7 +17,7 @@
 
 ## Start the SudokuSolver server:
  * **Windows**: Open the folder in File Explorer, and double-click the shortcut called "SudokuSolver Listen" with a globe icon.
- * **Mac OSX**: Open the folder and double-click on "SudokuSolverConsoleListen"
+ * **Mac OSX**: Open the folder and double-click on "listen"
  * **Linux**: Run the `listen.sh` shell script.
  * **General command-line**: The `--listen` command-line option starts the server.
  * However you start the server, you should see the following message:
