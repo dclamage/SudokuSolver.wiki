@@ -16,15 +16,39 @@
  * Save the script.
 
 ## Start the SudokuSolver server:
- * The `--listen` command-line option starts the server.
- * You should see the following message:
+ * **Windows**: Open the folder in File Explorer, and double-click the shortcut called "SudokuSolver Listen" with a globe icon.
+ * **Mac OSX**: Open the folder and double-click on "SudokuSolverConsoleListen"
+ * **Linux**: Run the `listen.sh` shell script.
+ * **General command-line**: The `--listen` command-line option starts the server.
+ * However you start the server, you should see the following message:
 ```
 Accepting connections from localhost:4545
 Press CTRL + Q to quit.
 ```
 
-## Feature Requests
+## Open the f-puzzles site
+* Visit https://www.f-puzzles.com
+* If the userscript successfully installed, there should now be a "Connect" button on the top right. Click that button.
+* If the SudokuSolver server is succesfully running, then the button should change to say "Disconnect"
+* Open the solver panel (button to the right of the Solve button).
+* There should be two new checkboxes there, for "True Candid." and "Simple Logic"
 
+## Solver Functionality
+* **Solve**: Finds and displays a random solution to the puzzle. Never respects centermarks.
+* **Solution Path**: Will attempt to solve the puzzle logically. The final result is displayed afterwards, and the solver console will contain all the logical steps taken. Always respects center marks. If you don't want center marks respected, then clear the puzzle first.
+* **Step**: Takes one logical step and shows the result, along with the step description in the solver console. Always respects center marks. If you don't want center marks respected, then clear the puzzle first.
+* **Check**: Determines if the puzzle has 0, 1, or 2+ solutions and displays the result in the console. Never respects centermarks.
+* **Solution Count**: Determines the exact number of solutions to the puzzle. Shows progress in the console as it finds solutions, and then the final result when completed. Never respects centermarks.
+* **True Candid.**: Stands for "True Candidates". Toggles the real-time display of true candidates while changing the puzzle. True candidates are candidates which actually can lead to a solution. Never respects centermarks.
+* **Simple Logic**: When toggled on, the Solution Path and Step functions will never use non-trivial contradiction steps. A "trivial" contradiction step is when basic enforcement of the constraints cause a candidate to be invalid (but wasn't found by that constraint's direct logic), rather than any logical steps having to be taken.
+
+## Stability
+The userscript and solver is still in alpha, and as such may run into strange issues sometimes. If it does, try the following steps in order until the issue is fixed:
+ 1. Click the "Connect/Disconnect/Calculating..." button to disconnect, then connect again.
+ 2. Quit the solver and run it again, then reconnect.
+ 3. Quit the solver, use the "Open with Link" option in the f-puzzles Export menu to open a copy of the site in a new tab, and then close the old tab. Then, start the server again and connect from the new tab.
+
+## Feature Requests / Reporting Issues
  * I'd love to hear how you're using this feature! I have many improvements planned, but I'm happy to hear your suggestions so that I can prioritize ones that people want to use. So please let me know!
- * You can request a feature by [creating an issue](https://github.com/dclamage/SudokuSolver/issues), or by [joining the discord server](https://discord.gg/AEhpTG4z45).
+ * You can report a problem or request a feature by [creating an issue](https://github.com/dclamage/SudokuSolver/issues), or by [joining the Discord server](https://discord.gg/AEhpTG4z45).
  * Please look over the issues first to see if it already exists before creating a new one.
