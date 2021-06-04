@@ -4,6 +4,14 @@ SudokuSolver is a set of portable files which require no installation. It is als
 ## Initial Setup
 1. Download the [latest release](https://github.com/dclamage/SudokuSolver/releases) of SudokuSolver for your platform.
 2. Create a directory for the solver and extract all the files there.
+3. If your extracted folder looks like the "Incorrect Download" image below, then you did not download the correct thing. You downloaded the source code instead of the release. Please read the release notes at the above link to see exactly which file to download for your platform and OS. Expand the "Assets" dropdown under it for the list of files available to download.
+
+**Incorrect Download. This is the source code!**
+<img src="./sourcecode.png" alt="Source Code Folder" />
+
+**Correct Download**
+<img src="./correctdownload.png" alt="Correct Folder" />
+*Note: Different platforms and future releases may look slightly different from this, but you can see the obvious difference between these two download folders.*
 
 ## Running the Program (Windows)
 1. Open a command window by opening the start menu and typing `cmd` and pressing enter.
