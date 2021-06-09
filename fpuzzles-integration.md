@@ -53,20 +53,23 @@ There are also additional user scripts for f-puzzles which you may find useful, 
 
 <img src="./installfromurl.png" alt="Install from URL" />  
 
-1. Adds multicolor and blue cage selection modes:
+1. Adds multicolor and blue cage selection modes:  
 https://gist.github.com/dclamage/54934b266608f79f8e534736213975b2/raw/fpuzzles-multicolor.js
 
-2. Changes behavior of spacebar to rotate through modes (instead of pausing):
+2. Changes behavior of spacebar to rotate through modes (instead of pausing):  
 https://gist.github.com/dclamage/4246112400e07c8aa22f1ff46c104cc8/raw/fpuzzles-spacebar.js
 
-3. Removes the confirmation dialog when closing the tab:
+3. Removes the confirmation dialog when closing the tab:  
 https://gist.github.com/dclamage/ffc19b8c6b7046259404f4b8b76f5977/raw/fpuzzles-noconfirm.js
 
-4. Changes WASD and shift-WASD to do the same as arrow keys.
+4. Changes WASD and shift-WASD to do the same as arrow keys:  
 https://gist.github.com/dclamage/bb16a3a5d4dd3c1ebbd5cbd1a7ea7cce/raw/fpuzzles-wasd.js
 
-5. Paste (ctrl+v) while typing cosmetic text. This allows pasting unicode characters.
+5. Paste (ctrl+v) while typing cosmetic text. This allows pasting unicode characters:  
 https://gist.githubusercontent.com/dclamage/f3c0cad6bb9977b2324a0b2364c5439f/raw/fpuzzles-paste.js
+
+6. Press ctrl+value with nothing selected to select all markings with that value:  
+https://gist.githubusercontent.com/dclamage/ca9aab30f3f5ae6438a40259bf8a2d41/raw/fpuzzles-selectval.js
 
 ## Feature Requests / Reporting Issues
  * I'd love to hear how you're using this feature! I have many improvements planned, but I'm happy to hear your suggestions so that I can prioritize ones that people want to use. So please let me know!
