@@ -31,7 +31,7 @@ Press CTRL + Q to quit.
 * If the userscript successfully installed, there should now be a "Connect" button on the top right. Click that button.
 * If the SudokuSolver server is succesfully running, then the button should change to say "Disconnect"
 * Open the solver panel (button to the right of the Solve button).
-* There should be two new checkboxes there, for "True Candid." and "Simple Logic"
+* There should be a new checkbox there for "True Candid."
 
 ## Solver Functionality
 * **Solve**: Finds and displays a random solution to the puzzle. Never respects centermarks.
@@ -40,7 +40,9 @@ Press CTRL + Q to quit.
 * **Check**: Determines if the puzzle has 0, 1, or 2+ solutions and displays the result in the console. Never respects centermarks.
 * **Solution Count**: Determines the exact number of solutions to the puzzle. Shows progress in the console as it finds solutions, and then the final result when completed. Never respects centermarks.
 * **True Candid.**: Stands for "True Candidates". Toggles the real-time display of true candidates while changing the puzzle. True candidates are candidates which actually can lead to a solution. Never respects centermarks.
-* **Simple Logic**: When toggled on, the Solution Path and Step functions will never use non-trivial contradiction steps. A "trivial" contradiction step is when basic enforcement of the constraints cause a candidate to be invalid (but wasn't found by that constraint's direct logic), rather than any logical steps having to be taken.
+* **Settings**: There is a settings button (with a cog icon) next to the connect button, which opens a panel with the following options:
+  * **Simple Logic Only**: When toggled on, the Solution Path and Step functions will never use non-trivial contradiction steps. A "trivial" contradiction step is when basic enforcement of the constraints cause a candidate to be invalid (but wasn't found by that constraint's direct logic), rather than any logical steps having to be taken.
+  * **Colored True Candidates**: When toggled on, this option makes the "True candidates" calculation take longer, but color-codes the candidates based on how many solutions would remain if that candidate were given. A green color means there is only one solution. Otherwise, the candidate has a shade of blue, with the blue shade getting darker as the number of solutions increases from 2 and 8. 8 and above is always the same dark blue color.
 
 ## Stability
 The userscript and solver is still in alpha, and as such may run into strange issues sometimes. If it does, try the following steps in order until the issue is fixed:
