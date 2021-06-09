@@ -48,6 +48,26 @@ The userscript and solver is still in alpha, and as such may run into strange is
  2. Quit the solver and run it again, then reconnect.
  3. Quit the solver, use the "Open with Link" option in the f-puzzles Export menu to open a copy of the site in a new tab, and then close the old tab. Then, start the server again and connect from the new tab.
 
+## Additional Scripts
+There are also additional user scripts for f-puzzles which you may find useful, but aren't related to the solver. To install them, use the "Install from URL" feature of the Tampermonkey Dashboard.
+
+<img src="./installfromurl.png" alt="Install from URL" />  
+
+1. Adds multicolor and blue cage selection modes:
+https://gist.github.com/dclamage/54934b266608f79f8e534736213975b2/raw/fpuzzles-multicolor.js
+
+2. Changes behavior of spacebar to rotate through modes (instead of pausing):
+https://gist.github.com/dclamage/4246112400e07c8aa22f1ff46c104cc8/raw/fpuzzles-spacebar.js
+
+3. Removes the confirmation dialog when closing the tab:
+https://gist.github.com/dclamage/ffc19b8c6b7046259404f4b8b76f5977/raw/fpuzzles-noconfirm.js
+
+4. Changes WASD and shift-WASD to do the same as arrow keys.
+https://gist.github.com/dclamage/bb16a3a5d4dd3c1ebbd5cbd1a7ea7cce/raw/fpuzzles-wasd.js
+
+5. Paste (ctrl+v) while typing cosmetic text. This allows pasting unicode characters.
+https://gist.githubusercontent.com/dclamage/f3c0cad6bb9977b2324a0b2364c5439f/raw/fpuzzles-paste.js
+
 ## Feature Requests / Reporting Issues
  * I'd love to hear how you're using this feature! I have many improvements planned, but I'm happy to hear your suggestions so that I can prioritize ones that people want to use. So please let me know!
  * You can report a problem or request a feature by [creating an issue](https://github.com/dclamage/SudokuSolver/issues), or by [joining the Discord server](https://discord.gg/AEhpTG4z45).
