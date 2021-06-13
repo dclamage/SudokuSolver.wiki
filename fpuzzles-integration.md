@@ -43,6 +43,7 @@ Press CTRL + Q to quit.
 * **Settings**: There is a settings button (with a cog icon) next to the connect button, which opens a panel with the following options:
   * **Simple Logic Only**: When toggled on, the Solution Path and Step functions will never use non-trivial contradiction steps. A "trivial" contradiction step is when basic enforcement of the constraints cause a candidate to be invalid (but wasn't found by that constraint's direct logic), rather than any logical steps having to be taken.
   * **Colored True Candidates**: When toggled on, this option makes the "True candidates" calculation take longer, but color-codes the candidates based on how many solutions would remain if that candidate were given. A green color means there is only one solution. Otherwise, the candidate has a shade of blue, with the blue shade getting darker as the number of solutions increases from 2 and 8. 8 and above is always the same dark blue color.
+  * **Edit Given Pencilmarks**: Allows for editing "Given Pencilmarks" which limit the options in a cell when considered by the logical and brute force solvers. They are rendered separately and cannot be overriden by normal center pencilmarks. Works especially well with the "True Candidates" feature.
 
 ## Stability
 The userscript and solver is still in alpha, and as such may run into strange issues sometimes. If it does, try the following steps in order until the issue is fixed:
