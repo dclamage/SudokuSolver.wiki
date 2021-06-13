@@ -29,6 +29,7 @@ This is an exhaustive list of all supported constraints. For context, see the [[
 |Sandwich|sandwich|Expects exactly 1 group:<br />`vcell`: Such as `23r0c3`. `v` is the value of the clue, and the `cell` is the location outside the grid where the clue is placed.|Clues outside the grid indicate the sum of the digits between the `1` and maximum value in the row/col.|
 |Sum|sum|Expects at least 1 group:<br />`negv`: Such as `neg1`. Adds a negative constraint for the value `v`.<br />`cells`: Exactly two cells which must have a sum of 5.<br />`vcells`: Such as `5r1-2c1` or `10r1c1r1c2`. A value and then exactly two cells which must sum to that value.|Orthogonal cells separated by a marker must have a sum specified by the marker. Can also enable the "negative constraint" where cells not separated by a marker cannot have the sum specified.|
 |Taxicab|taxi|Expects exactly 1 group:<br />`v`: Such as `2`. The taxicab distance.|Two cells separated by the taxicab distance specified cannot be the same value.|
+|Self Taxicab|selftaxi|Expects no groups|A cell of value `v` cannot be a taxicab distance of `v` away from the same value.|
 |Thermometer|thermo|Expects exactly 1 group:<br />`cells`: The cells in order which form the line.|Cells along the line must strictly increase from the first cell.|
 
 \* Diagonally adjacent cell constraints will be improved to be more generic and support markers with negative constraint, similar to the orthogonal constraints. At that point, these more specific parameters may be changed or removed.
