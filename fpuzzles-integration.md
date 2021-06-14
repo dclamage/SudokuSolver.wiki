@@ -41,8 +41,15 @@ Press CTRL + Q to quit.
 * **Solution Count**: Determines the exact number of solutions to the puzzle. Shows progress in the console as it finds solutions, and then the final result when completed. Never respects centermarks.
 * **True Candid.**: Stands for "True Candidates". Toggles the real-time display of true candidates while changing the puzzle. True candidates are candidates which actually can lead to a solution. Never respects centermarks.
 * **Settings**: There is a settings button (with a cog icon) next to the connect button, which opens a panel with the following options:
-  * **Simple Logic Only**: When toggled on, the Solution Path and Step functions will never use non-trivial contradiction steps. A "trivial" contradiction step is when basic enforcement of the constraints cause a candidate to be invalid (but wasn't found by that constraint's direct logic), rather than any logical steps having to be taken.
-  * **Colored True Candidates**: When toggled on, this option makes the "True candidates" calculation take longer, but color-codes the candidates based on how many solutions would remain if that candidate were given. A green color means there is only one solution. Otherwise, the candidate has a shade of blue, with the blue shade getting darker as the number of solutions increases from 2 and 8. 8 and above is always the same dark blue color.
+  * **Logical Solve Settings**: Allows disabling types of logic used by the logical solver. Uncheck the boxes to prevent the logical solver from using those techniques.
+    * **Tuples**: This disables pairs, triples, etc.
+    * **Pointing**: Disables pointing and box-line reduction.
+    * **Fishes**: Disables x-wing, swordfish, jellyfish, etc.
+    * **Wings**: Disables y-wing, XY-wing, etc.
+    * **Contradictions**: Disables generic contradiction steps, other than "trivial contradictions" which cannot be disabled.
+  * **True Candidates Settings**:
+    * **Solution Count**: When toggled on, this option makes the calculation take longer, but color-codes the candidates based on how many solutions would remain if that candidate were given. A green color means there is only one solution. Otherwise, the candidate has a shade of blue, with the blue shade getting darker as the number of solutions increases from 2 and 8. 8 and above is always the same dark blue color.
+    * **Include Logical Candidates**: Includes any candidates that the logical solver ("Solution Path") would find. This respects the enabled/disabled logical techniques. Candidates which lead to 0 solutions are marked red. This is useful for preserving a desired technique in the puzzle while still knowing whether there is a solution.
   * **Edit Given Pencilmarks**: Allows for editing "Given Pencilmarks" which limit the options in a cell when considered by the logical and brute force solvers. They are rendered separately and cannot be overriden by normal center pencilmarks. Works especially well with the "True Candidates" feature.
 
 ## Stability
