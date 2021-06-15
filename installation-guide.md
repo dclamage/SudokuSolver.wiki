@@ -20,7 +20,7 @@ SudokuSolver is a set of portable files which require no installation. It is als
 ```
 SudokuSolverConsole
 ```
-4. You should see the a help message appear.
+4. You should see a help message appear.
     * **NOTE:** Double-clicking the exe from explorer will run the program, but it will also immediately close after finishing.
 
 ## Running the Program (OSX / Linux)

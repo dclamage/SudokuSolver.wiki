@@ -13,7 +13,7 @@
  * Click the Utilities tab
  * Under "File" click the "Choose File" button under import
  * Browse to the folder where you extracted SudokuSolver and choose the `Fpuzzles-SudokuSolver.user.js` file.
- * Save the script.
+ * Click the Install button.
 
 ## Start the SudokuSolver server:
  * **Windows**: Open the folder in File Explorer, and double-click the shortcut called "SudokuSolver Listen" with a globe icon.
@@ -45,7 +45,7 @@ Press CTRL + Q to quit.
     * **Tuples**: This disables pairs, triples, etc.
     * **Pointing**: Disables pointing and box-line reduction.
     * **Fishes**: Disables x-wing, swordfish, jellyfish, etc.
-    * **Wings**: Disables y-wing, XY-wing, etc.
+    * **Wings**: Disables y-wing, xyz-wing, etc.
     * **Contradictions**: Disables generic contradiction steps, other than "trivial contradictions" which cannot be disabled.
   * **True Candidates Settings**:
     * **Solution Count**: When toggled on, this option makes the calculation take longer, but color-codes the candidates based on how many solutions would remain if that candidate were given. A green color means there is only one solution. Otherwise, the candidate has a shade of blue, with the blue shade getting darker as the number of solutions increases from 2 and 8. 8 and above is always the same dark blue color.
