@@ -82,6 +82,9 @@ https://gist.githubusercontent.com/dclamage/f3c0cad6bb9977b2324a0b2364c5439f/raw
 6. Press ctrl+value with nothing selected to select all markings with that value:  
 https://gist.githubusercontent.com/dclamage/ca9aab30f3f5ae6438a40259bf8a2d41/raw/fpuzzles-selectval.js
 
+7. Adds additional constraints to f-puzzles. Currently Renban and Whispers lines.
+https://gist.githubusercontent.com/dclamage/3d76a56c9153a8546888a31d65765cb7/raw/fpuzzles-newconstraints.js
+
 ## Feature Requests / Reporting Issues
  * I'd love to hear how you're using this feature! I have many improvements planned, but I'm happy to hear your suggestions so that I can prioritize ones that people want to use. So please let me know!
  * You can report a problem or request a feature by [creating an issue](https://github.com/dclamage/SudokuSolver/issues), or by [joining the Discord server](https://discord.gg/AEhpTG4z45).
