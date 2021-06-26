@@ -91,6 +91,9 @@ https://gist.github.com/dclamage/bba785d617abb6b6a5a5543065ac880b/raw/fpuzzles-c
 9. Changes non-given values to a blue color so they're more distinguishable from givens, especially for those with poor vision.
 https://gist.github.com/dclamage/9a40dc9433d903feeee78a085377e81e/raw/fpuzzles-bluevalues.js
 
+10. Directly edit the json puzzle data straight in f-puzzles with undo/redo history. Use ctrl+j to open the editor, and then ctrl+s to save and close, or ctrl+x to close without saving.
+https://gist.github.com/dclamage/e2645050a1a1dec51399d8cc04867a6d/raw/fpuzzles-jsoneditor.user.js
+
 ## Feature Requests / Reporting Issues
  * I'd love to hear how you're using this feature! I have many improvements planned, but I'm happy to hear your suggestions so that I can prioritize ones that people want to use. So please let me know!
  * You can report a problem or request a feature by [creating an issue](https://github.com/dclamage/SudokuSolver/issues), or by [joining the Discord server](https://discord.gg/AEhpTG4z45).
