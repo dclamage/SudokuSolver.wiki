@@ -1,5 +1,9 @@
 # f-puzzles.com Integration
 
+## Introduction
+* Sudoku Solver can integrate directly with the f-puzzles website, and provides several solving tools which are very helpful when setting puzzles.
+* For a demonstration of using the tooling to construct a classic Sudoku, watch [this video](https://youtu.be/f9cZbq8K-FI).
+
 ## Initial Setup
 * Follow the [[Installation Guide|installation-guide]].
 
