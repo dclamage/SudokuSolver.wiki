@@ -101,6 +101,9 @@ https://gist.github.com/dclamage/e2645050a1a1dec51399d8cc04867a6d/raw/fpuzzles-j
 11. Allows setters to specify a solution to the puzzle, which is checked in solve mode when the final digit is entered.
 https://gist.github.com/dclamage/63cc6241752dbeb1214328f4ae655cf7/raw/fpuzzles-solution.user.js
 
+12. Modifies the "New Grid" popup to include an entry to paste a string of givens. (Created by RSP)
+https://gist.github.com/dclamage/bd07bc571fac98e58953b47db7ddb47a/raw/ImExGivens.user.js
+
 ## Feature Requests / Reporting Issues
  * I'd love to hear how you're using this feature! I have many improvements planned, but I'm happy to hear your suggestions so that I can prioritize ones that people want to use. So please let me know!
  * You can report a problem or request a feature by [creating an issue](https://github.com/dclamage/SudokuSolver/issues), or by [joining the Discord server](https://discord.gg/AEhpTG4z45).
