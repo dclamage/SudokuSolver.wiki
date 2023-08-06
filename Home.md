@@ -8,6 +8,9 @@
 ## Getting Help:
 * You can find real-time help by [joining the Discord server](https://discord.gg/AEhpTG4z45).
 
+## Video Tutorial Series:
+* [[Adding-Constraints-Tutorial-Series]]
+
 ## Contributing
 * If you would like to contribute to the project, there are plenty of tasks to do.
 * Take a look at any [active issues](https://github.com/dclamage/SudokuSolver/issues) to see if any are ones that you would like to tackle.
