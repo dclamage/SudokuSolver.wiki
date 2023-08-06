@@ -9,7 +9,7 @@
 * You can find real-time help by [joining the Discord server](https://discord.gg/AEhpTG4z45).
 
 ## Video Tutorial Series:
-* [[Adding-Constraints-Tutorial-Series]]
+* [[Adding new constraint programming lectures|Adding-Constraints-Tutorial-Series]]
 
 ## Contributing
 * If you would like to contribute to the project, there are plenty of tasks to do.
