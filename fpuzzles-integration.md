@@ -19,7 +19,7 @@
  * Browse to the folder where you extracted SudokuSolver and choose the `Fpuzzles-SudokuSolver.user.js` file.
  * Click the Install button.
 
-## Install the constraint script [Version 0.4.0+]
+## Install the new constraints script [Version 0.4.0+]
 
  * Same as above, but choose the `fpuzzles-newconstraints.js` file.
  * Below you will find a list of additional user scripts, including an "additional constraints" script. Always use the script that comes with the solver, rather than the one listed below.
