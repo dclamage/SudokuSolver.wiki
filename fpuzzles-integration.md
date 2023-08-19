@@ -19,6 +19,11 @@
  * Browse to the folder where you extracted SudokuSolver and choose the `Fpuzzles-SudokuSolver.user.js` file.
  * Click the Install button.
 
+## Install the constraint script [Version 0.4.0+]
+
+ * Same as above, but choose the `fpuzzles-newconstraints.js` file.
+ * Below you will find a list of additional user scripts, including an "additional constraints" script. Always use the script that comes with the solver, rather than the one listed below.
+
 ## Start the SudokuSolver server:
  * **Windows**: Open the folder in File Explorer, and double-click the shortcut called "SudokuSolver Listen" with a globe icon.
  * **Mac OSX**: Open the folder and double-click on "listen"
@@ -86,7 +91,7 @@ https://gist.githubusercontent.com/dclamage/f3c0cad6bb9977b2324a0b2364c5439f/raw
 6. Press ctrl+value with nothing selected to select all markings with that value:  
 https://gist.githubusercontent.com/dclamage/ca9aab30f3f5ae6438a40259bf8a2d41/raw/fpuzzles-selectval.js
 
-7. Adds additional constraints to f-puzzles. Currently Renban and Whispers lines.
+7. Adds additional constraints to f-puzzles. Currently Renban and Whispers lines. [Do not use with version 0.4.0+, and instead use the one that comes with the zip file]
 https://gist.githubusercontent.com/dclamage/3d76a56c9153a8546888a31d65765cb7/raw/fpuzzles-newconstraints.js
 
 8. Lowers CPU usage by preventing re-draws while no inputs are occurring.
