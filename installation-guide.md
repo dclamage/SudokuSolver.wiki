@@ -2,7 +2,12 @@
 SudokuSolver is a set of portable files which require no installation. It is also a command-line application, and it is out of scope of this document to teach you how to use the command-line tools for your operating system. You will need a rudimentary understanding of what a command window or terminal is, how to change directories within it, and how to run programs which are the in the current directory with command-line options.
 
 ## Initial Setup
-1. Download the [latest release](https://github.com/dclamage/SudokuSolver/releases) of SudokuSolver for your platform.
+1. Download the [latest release](https://github.com/dclamage/SudokuSolver/releases) of SudokuSolver for your platform or download the [current development](https://nightly.link/dclamage/SudokuSolver/actions/runs/5867016827/SudokuSolver-0.4.2-alpha.zip) build. If you download the development build, it comes with all platforms, so you'll need to extract it and then choose the correct zip file:  
+  `win-x64`: Almost all Windows users (including Windows 10/11 users) will want this file.  
+  `win10-arm64`: This is for ARM-based Windows, such as Surface X tablets.  
+  `osx-x64`: All Apple OSX users should use this, including ARM-based OSX.  
+  `osx-arm64`: Intended for ARM-based Apple OSX users, but it does not work yet because it is not signed and notarized by Apple.  
+  `linux-x64`: For Linux users. Linux users may also consider building from source.
 2. Create a directory for the solver and extract all the files there.
 3. If your extracted folder looks like the "Incorrect Download" image below, then you did not download the correct thing. You downloaded the source code instead of the release. Please read the release notes at the above link to see exactly which file to download for your platform and OS. Expand the "Assets" dropdown under it for the list of files available to download.
 
