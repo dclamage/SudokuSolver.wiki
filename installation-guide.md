@@ -18,7 +18,10 @@ SudokuSolver is a set of portable files which require no installation. It is als
 <img src="./correctdownload.png" alt="Correct Folder" />  
 *Note: Different platforms and future releases may look slightly different from this, but you can see the obvious difference between these two download folders.*
 
-## Running the Program (Windows) [You can skip this if you intend to only use the f-puzzles integration]
+## Using with f-puzzles
+See [[Using f-puzzles.com Integration|fpuzzles-integration]] for instructions to integrate with f-puzzles. The instructions below are to run the solver in a standalone way without f-puzzles.
+
+## Running the Program (Windows)
 1. Open a command window by opening the start menu and typing `cmd` and pressing enter.
 2. Change directory to where you extracted the zip file.
 3. Type the following command:
