@@ -1,5 +1,5 @@
 # Intallation Guide
-SudokuSolver is a set of portable files which require no installation. It is also a command-line application, and it is out of scope of this document to teach you how to use the command-line tools for your operating system. You will need a rudimentary understanding of what a command window or terminal is, how to change directories within it, and how to run programs which are the in the current directory with command-line options.
+SudokuSolver is a set of portable files which require no installation. You will need a rudimentary understanding of what zip files are and how to extract them to a memorable location.
 
 ## Initial Setup
 1. Download the [latest stable release](https://github.com/dclamage/SudokuSolver/releases) of SudokuSolver for your platform or download the [beta development](https://nightly.link/dclamage/SudokuSolver/actions/runs/5867016827/SudokuSolver-0.4.2-alpha.zip) build. If you download the development build, it comes with all platforms, so you'll need to extract it and then choose the correct zip file:  
@@ -22,6 +22,8 @@ SudokuSolver is a set of portable files which require no installation. It is als
 See [[Using f-puzzles.com Integration|fpuzzles-integration]] for instructions to integrate with f-puzzles. The instructions below are to run the solver in a standalone way without f-puzzles.
 
 ## Running the Program (Windows)
+SudokuSolver is a command-line application, and it is out of scope of this document to teach you how to use the command-line tools for your operating system. You will need a rudimentary understanding of what a command window or terminal is, how to change directories within it, and how to run programs which are the in the current directory with command-line options. If you only want to use the f-puzzles integration, see the section above.
+
 1. Open a command window by opening the start menu and typing `cmd` and pressing enter.
 2. Change directory to where you extracted the zip file.
 3. Type the following command:
