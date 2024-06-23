@@ -4,7 +4,7 @@ SudokuSolver is a set of portable files which require no installation. You will 
 ## Initial Setup
 1. Download the [latest stable release](https://github.com/dclamage/SudokuSolver/releases) of SudokuSolver (not recommended) for your platform or download the [beta development](https://nightly.link/dclamage/SudokuSolver/actions/runs/9632187272/SudokuSolver-0.4.2-alpha.zip) build (recommended). If you download the development build, it comes with all platforms, so you'll need to extract it and then choose the correct zip file:  
   `win-x64`: Almost all Windows users (including Windows 10/11 users) will want this file.  
-  `win-arm64` (previously named `win10-arm64`): This is for ARM-based Windows, such as Surface X tablets.  
+  `win-arm64` (previously named `win10-arm64`): This is for ARM-based Windows, such as Surface X tablets or the new "Copilot" laptops.  
   `osx-x64`: All Apple OSX users should use this, including ARM-based OSX.  
   `osx-arm64`: Intended for ARM-based Apple OSX users, but it does not work yet because it is not signed and notarized by Apple.  
   `linux-x64`: For Linux users. Linux users may also consider building from source.
