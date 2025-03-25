@@ -2,21 +2,12 @@
 SudokuSolver is a set of portable files which require no installation. You will need a rudimentary understanding of what zip files are and how to extract them to a memorable location.
 
 ## Initial Setup
-1. Download the [latest stable release](https://github.com/dclamage/SudokuSolver/releases) of SudokuSolver (not recommended) for your platform or download the [beta development](https://nightly.link/dclamage/SudokuSolver/actions/runs/12112866391/SudokuSolver-0.4.2-alpha.zip) build (recommended). If you download the development build, it comes with all platforms, so you'll need to extract it and then choose the correct zip file:  
-  `win-x64`: Almost all Windows users (including Windows 10/11 users) will want this file.  
-  `win-arm64`: This is for ARM-based Windows, such as Surface X tablets or the new "Copilot" laptops.  
-  `osx-x64`: All Apple OSX users should use this, including ARM-based OSX.  
-  `osx-arm64`: Intended for ARM-based Apple OSX users, but it does not work yet because it is not signed and notarized by Apple.  
-  `linux-x64`: For Linux users. Linux users may also consider building from source.
+1. Download the [latest stable release](https://github.com/dclamage/SudokuSolver/releases) of SudokuSolver for your platform. Here's how to choose the correct download:  
+- The **majority of Windows users** will want: [SudokuSolver-1.0.0-win-x64.zip](https://github.com/dclamage/SudokuSolver/releases/download/v1.0.0/SudokuSolver-1.0.0-win-x64.zip)
+- Windows **ARM64** users (such as **Surface Tablets**): [SudokuSolver-1.0.0-win-arm64.zip](https://github.com/dclamage/SudokuSolver/releases/download/v1.0.0/SudokuSolver-1.0.0-win-arm64.zip)
+- MacOS users (supports x64 and arm64): [SudokuSolver-1.0.0-osx.dmg](https://github.com/dclamage/SudokuSolver/releases/download/v1.0.0/SudokuSolver-1.0.0-osx.dmg)
+- Linux users (should work for most major distros): [SudokuSolver-1.0.0-linux-x64.tar.gz](https://github.com/dclamage/SudokuSolver/releases/download/v1.0.0/SudokuSolver-1.0.0-linux-x64.tar.gz)
 2. Create a directory for the solver and extract all the files there.
-3. If your extracted folder looks like the "Incorrect Download" image below, then you did not download the correct thing. You downloaded the source code instead of the release. Please read the release notes at the above link to see exactly which file to download for your platform and OS. Expand the "Assets" dropdown under it for the list of files available to download.
-
-**Incorrect Download. This is the source code!**  
-<img src="./sourcecode.png" alt="Source Code Folder" />
-
-**Correct Download**  
-<img src="./correctdownload.png" alt="Correct Folder" />  
-*Note: Different platforms and future releases may look slightly different from this, but you can see the obvious difference between these two download folders.*
 
 ## Using with f-puzzles
 See [[Using f-puzzles.com Integration|fpuzzles-integration]] for instructions to integrate with f-puzzles. The instructions below are to run the solver in a standalone way without f-puzzles.
@@ -35,7 +26,7 @@ SudokuSolverConsole
 
 ## Running the Program (OSX / Linux)
 1. Open a terminal
-2. Change directory to where you extracted the zip / tar.gz file.
+2. Change directory to where you installed the dmg file.
 3. Type the following command:
 ```
 ./SudokuSolverConsole
@@ -51,29 +42,6 @@ chmod +x SudokuSolverConsole
     * **NOTE:** Extracting into the existing directory and replacing all files should work, but may cause issues if old files remain which are no longer used.
 2. If using the [[f-puzzles.com Integration|fpuzzles-integration]], remember to update your user script as well.
 3. [Join the Discord server](https://discord.gg/AEhpTG4z45) to receive notifications about new releases.
-
-## Additional Note for Mac (OSX) Users
-If you're using MacOS Catalina, you may encounter security warnings like the one pictured below when running SudokuSolverConsole for the first time.
-
-<img src="./securitywarning.png" alt="MacOS security warning" width="400"/>
-
-To run SudokuSolverConsole:
-
-1. Press the Cancel button
-2. Open SystemPreferences
-3. Click on Security & Privacy.
-4. You should see a message like the following in the General tab.
-
-<img src="./systempreferences.png" alt="MacOS SystemPreferences" width="500"/>
-
-5. Click Allow Anyway.
-6. Re-run SudokuSolverConsole.
-7. You will see a warning message like before, but this time with an Open button.
-
-<img src="./securitywarning2.png" alt="MacOS security warning" width="400"/>
-
-8. Click Open.
-9. You will see several more warning messages for each dylib used by SudokuSolverConsole, for which you'll have to repeat the steps above.
 
 ## What next
 * [[Using f-puzzles.com Integration|fpuzzles-integration]] - Set up f-puzzles.com integration.
