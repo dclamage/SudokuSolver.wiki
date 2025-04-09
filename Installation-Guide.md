@@ -1,4 +1,4 @@
-# Intallation Guide
+# Installation Guide
 SudokuSolver is a set of portable files which require no installation. You will need a rudimentary understanding of what zip files are and how to extract them to a memorable location.
 
 ## Initial Setup
