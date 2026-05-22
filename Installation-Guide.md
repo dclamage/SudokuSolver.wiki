@@ -2,12 +2,7 @@
 SudokuSolver is a set of portable files which require no installation. You will need a rudimentary understanding of what zip files are and how to extract them to a memorable location.
 
 ## Initial Setup
-1. Download the [latest stable release](https://github.com/dclamage/SudokuSolver/releases) of SudokuSolver for your platform. Here's how to choose the correct download:  
-- The **majority of Windows users** will want: [SudokuSolver-1.2.166-win-x64.zip](https://github.com/dclamage/SudokuSolver/releases/download/v1.2.166/SudokuSolver-1.2.166-win-x64.zip)
-- Windows **ARM64** users (such as some rare **Surface Tablets**): [SudokuSolver-1.2.166-win-arm64.zip](https://github.com/dclamage/SudokuSolver/releases/download/v1.2.166/SudokuSolver-1.2.166-win-arm64.zip)
-- Pre-M1 MacOS users (x64): [SudokuSolver-1.2.170-osx-x64.zip](https://github.com/dclamage/SudokuSolver/releases/download/v1.2.166/SudokuSolver-1.2.170-osx-x64.zip)
-- M1+ MacOS users (ARM): [SudokuSolver-1.2.170-osx-arm64.zip](https://github.com/dclamage/SudokuSolver/releases/download/v1.2.166/SudokuSolver-1.2.170-osx-arm64.zip)
-- Linux users (x64) (should work for most major distros): [SudokuSolver-1.2.166-linux-x64.zip](https://github.com/dclamage/SudokuSolver/releases/download/v1.2.166/SudokuSolver-1.2.166-linux-x64.zip)
+1. Download the [latest stable release](https://github.com/dclamage/SudokuSolver/releases) of SudokuSolver for your platform.
 2. Create a directory for the solver and extract all the files there.
 
 ## Using with f-puzzles
